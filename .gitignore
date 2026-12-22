@@ -1,0 +1,71 @@
+# Local private datasets, recordings, persistent spatial memory store, thumbnails,
+# and personal home floor-plan/room configs (public templates live in data_example/)
+/data/
+/local/
+
+# External reference repos and temporary worktrees
+/repo/
+
+# Task plans, offline prototypes, and evaluation evidence (includes live test screenshots)
+/task/
+
+# Locally installed skill directories and generated machine-local configs / secrets
+/.agents/
+*.local.json
+*.local.yaml
+*.local.yml
+brain.config.json
+panel.config.json
+panel-drive-limits.json
+bridge_access.json
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
+# .NET desktop panel build outputs (defense-in-depth; install script builds under local/)
+scripts/panel/bin/
+scripts/panel/obj/
+
+# Real-world photos & raster screenshots (defense-in-depth; never commit home photos;
+# if a redacted/synthetic mockup figure is intentionally published, whitelist its exact path)
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.gif
+*.heic
+*.tif
+*.tiff
+
+# Model weights, feature archives, and raw audio/video captures (defense-in-depth)
+*.npz
+*.npy
+*.pt
+*.pth
+*.onnx
+*.mp4
+*.mkv
+*.avi
+*.wav
+*.pcm
+
+# Python caches, test/lint caches, virtual environments, logs, and OS files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini

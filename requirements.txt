@@ -1,0 +1,7 @@
+# Core runtime dependencies for ebo-brain (Python 3.11+)
+# For GPU acceleration, install the CUDA-enabled PyTorch wheel matching your driver first:
+# https://pytorch.org/get-started/locally/
+torch>=2.2.0
+numpy>=1.26.0
+opencv-python>=4.9.0
+av>=12.0.0

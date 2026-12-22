@@ -1,0 +1,11 @@
+{
+  "body_repo_root": "../ebo_body",
+  "base_url": "http://127.0.0.1:18580",
+  "idle_release_sec": 120,
+  "max_speed": 0.8,
+  "min_move_duration_sec": 0.05,
+  "max_move_duration_sec": 2.0,
+  "max_trajectory_duration_sec": 15.0,
+  "request_timeout_sec": 15.0,
+  "default_settle_sec": 0.35
+}

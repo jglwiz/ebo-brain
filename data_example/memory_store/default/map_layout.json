@@ -1,0 +1,89 @@
+{
+  "schema": "ebo.minimap_layout.v2",
+  "view_box": [0, 0, 200, 110],
+  "dock": {
+    "label": "充电座",
+    "node_id": "N00",
+    "zone": "living_room",
+    "x": 20,
+    "y": 24,
+    "heading_deg": 0
+  },
+  "rooms": [
+    {
+      "id": "living_room",
+      "zone": "living_room",
+      "label": "客厅",
+      "short_label": "客厅",
+      "access": "allowed",
+      "x": 4,
+      "y": 4,
+      "w": 86,
+      "h": 60,
+      "anchor": [47, 34],
+      "default_heading_deg": 0
+    },
+    {
+      "id": "kitchen",
+      "zone": "kitchen",
+      "label": "厨房",
+      "short_label": "厨房 禁",
+      "access": "forbidden",
+      "x": 4,
+      "y": 68,
+      "w": 86,
+      "h": 38
+    },
+    {
+      "id": "corridor",
+      "zone": "corridor",
+      "label": "走廊",
+      "short_label": "走廊",
+      "access": "allowed",
+      "x": 94,
+      "y": 4,
+      "w": 34,
+      "h": 102,
+      "anchor": [111, 55],
+      "default_heading_deg": 90
+    },
+    {
+      "id": "bedroom",
+      "zone": "bedroom",
+      "label": "卧室",
+      "short_label": "卧室",
+      "access": "allowed",
+      "x": 132,
+      "y": 4,
+      "w": 64,
+      "h": 36,
+      "anchor": [164, 22],
+      "default_heading_deg": 180
+    },
+    {
+      "id": "study",
+      "zone": "study",
+      "label": "书房",
+      "short_label": "书房",
+      "access": "unmapped",
+      "x": 132,
+      "y": 44,
+      "w": 64,
+      "h": 30,
+      "anchor": [164, 59],
+      "default_heading_deg": 180
+    },
+    {
+      "id": "bathroom",
+      "zone": "bathroom",
+      "label": "卫生间",
+      "short_label": "卫生间 禁",
+      "access": "forbidden",
+      "x": 132,
+      "y": 78,
+      "w": 64,
+      "h": 28
+    }
+  ],
+  "node_anchors": {}
+}

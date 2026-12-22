@@ -1,0 +1,14 @@
+{
+  "host": "127.0.0.1",
+  "port": 18588,
+  "localize_interval_idle_sec": 3.0,
+  "localize_interval_driving_sec": 0.4,
+  "post_stop_settle_sec": 0.3,
+  "idle_change_check_sec": 0.8,
+  "idle_change_mad_threshold": 8.0,
+  "gpu_idle_unload_sec": 120.0,
+  "active_viewer_window_sec": 15.0,
+  "enable_live_localizer": true,
+  "minimap_default_visible": true,
+  "default_goal": ""
+}

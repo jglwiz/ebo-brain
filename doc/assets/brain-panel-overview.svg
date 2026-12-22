@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 650" width="1120" height="650" role="img" aria-label="ebo-brain 空间感知遥控面板与抽象小地图界面示意图">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1019"/>
+      <stop offset="100%" stop-color="#121b2b"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#182233"/>
+      <stop offset="100%" stop-color="#121926"/>
+    </linearGradient>
+    <linearGradient id="stageGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1828"/>
+      <stop offset="55%" stop-color="#13253c"/>
+      <stop offset="100%" stop-color="#0b1523"/>
+    </linearGradient>
+    <linearGradient id="blueBtn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a82ff"/>
+      <stop offset="100%" stop-color="#2258cc"/>
+    </linearGradient>
+    <linearGradient id="redBtn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e54854"/>
+      <stop offset="100%" stop-color="#b42332"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0" y="0" width="1120" height="650" rx="18" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1118" height="648" rx="17" fill="none" stroke="#2a3850" stroke-width="2"/>
+
+  <!-- Top Header -->
+  <g font-family="Segoe UI, Microsoft YaHei UI, sans-serif">
+    <rect x="24" y="16" width="38" height="32" rx="9" fill="#0d253a" stroke="#2d5a7b"/>
+    <ellipse cx="36" cy="32" rx="3.2" ry="5.2" fill="#68efee"/>
+    <ellipse cx="50" cy="32" rx="3.2" ry="5.2" fill="#68efee"/>
+    <text x="72" y="39" fill="#eef4ff" font-size="20" font-weight="700">EBO Brain</text>
+    <circle cx="192" cy="32" r="5" fill="#62dca7"/>
+    <text x="204" y="37" fill="#c8d6ea" font-size="14">已连接 · SSE 同步</text>
+
+    <text x="560" y="38" text-anchor="middle" fill="#8de6f0" font-size="16" font-weight="600">ebo-brain 视觉导航面板与小地图 (示意图)</text>
+
+    <rect x="786" y="17" width="84" height="32" rx="9" fill="url(#blueBtn)"/>
+    <text x="828" y="38" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">小地图 开</text>
+
+    <rect x="880" y="17" width="90" height="32" rx="9" fill="#182233" stroke="#2d3c54"/>
+    <text x="925" y="38" text-anchor="middle" fill="#cfe0f5" font-size="13">电量 86%</text>
+
+    <rect x="980" y="17" width="116" height="32" rx="9" fill="#192538" stroke="#3c5678"/>
+    <text x="1038" y="38" text-anchor="middle" fill="#81eeff" font-size="13" font-weight="600">断开 / 释放</text>
+  </g>
+
+  <!-- Left Main Video Stage -->
+  <g>
+    <rect x="24" y="64" width="760" height="562" rx="16" fill="url(#cardGrad)" stroke="#2b384e" stroke-width="1.5"/>
+    <rect x="34" y="74" width="740" height="482" rx="12" fill="url(#stageGrad)" stroke="#223249"/>
+
+    <!-- Synthetic Perspective Room Viewport (Zero Real Photos) -->
+    <g stroke="#294869" stroke-width="1.4" opacity="0.65">
+      <line x1="34" y1="365" x2="295" y2="255"/>
+      <line x1="774" y1="365" x2="515" y2="255"/>
+      <line x1="34" y1="460" x2="325" y2="290"/>
+      <line x1="774" y1="460" x2="485" y2="290"/>
+      <rect x="342" y="158" width="128" height="162" rx="4" fill="#17304d" fill-opacity="0.45" stroke="#4275a3"/>
+      <line x1="295" y1="255" x2="515" y2="255"/>
+      <line x1="205" y1="330" x2="605" y2="330"/>
+      <line x1="115" y1="418" x2="695" y2="418"/>
+    </g>
+
+    <!-- Synthetic Placeholder Badge -->
+    <rect x="190" y="216" width="248" height="42" rx="10" fill="#0b1523" fill-opacity="0.72" stroke="#35587a"/>
+    <text x="314" y="242" text-anchor="middle" fill="#9bc2e6" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">抽象占位画面 · 透明反代 ebo-body</text>
+
+    <!-- Top-Left Status Glass Pill -->
+    <rect x="50" y="90" width="330" height="36" rx="10" fill="#091423" fill-opacity="0.88" stroke="#3b6388"/>
+    <circle cx="68" cy="108" r="5" fill="#62dca7"/>
+    <text x="80" y="113" fill="#eef4ff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13" font-weight="600">直播中 · 1080P · 定位耗时 24 ms</text>
+
+    <!-- Top-Right Current Command HUD -->
+    <rect x="506" y="90" width="252" height="40" rx="10" fill="#091423" fill-opacity="0.88" stroke="#3b6388"/>
+    <text x="520" y="106" fill="#93a9c6" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="11">当前指令</text>
+    <text x="520" y="122" fill="#81eeff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13" font-weight="600">直行 40% · 避开禁止区</text>
+
+    <!-- Bottom-Right Compact Read-Only Abstract Minimap Overlay (Matches Fictional 6-Room data_example) -->
+    <g transform="translate(500, 326)">
+      <rect x="0" y="0" width="258" height="216" rx="13" fill="#08121f" fill-opacity="0.90" stroke="#47739c" stroke-width="1.5"/>
+
+      <!-- Minimap Header Bar -->
+      <text x="12" y="21" fill="#eef4ff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="12" font-weight="700">客厅 → 卧室</text>
+      <text x="246" y="21" text-anchor="end" fill="#81eeff" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="11">抽象示例户型</text>
+
+      <!-- Scaled Fictional 6-Room Schematic (200x110 -> 234x129 at x=12, y=30) -->
+      <g transform="translate(12, 30) scale(1.17)" font-family="Segoe UI, Microsoft YaHei UI, sans-serif">
+        <!-- Living Room (top-left, allowed) -->
+        <rect x="4" y="4" width="86" height="60" rx="4" fill="#17304d" stroke="#4a86bd" stroke-width="1.2"/>
+        <text x="47" y="24" text-anchor="middle" fill="#d8e9ff" font-size="9" font-weight="600">客厅</text>
+
+        <!-- Kitchen (bottom-left, forbidden) -->
+        <rect x="4" y="68" width="86" height="38" rx="4" fill="#3b1924" stroke="#d95364" stroke-width="1.2" stroke-dasharray="3 2"/>
+        <text x="47" y="90" text-anchor="middle" fill="#ff9ca6" font-size="9" font-weight="600">厨房 禁</text>
+
+        <!-- Corridor (vertical center, allowed) -->
+        <rect x="94" y="4" width="34" height="102" rx="4" fill="#152b44" stroke="#3f709e" stroke-width="1.2"/>
+        <text x="111" y="58" text-anchor="middle" fill="#c7dcf5" font-size="8.5" font-weight="600">走廊</text>
+
+        <!-- Bedroom (top-right, allowed, goal highlight) -->
+        <rect x="132" y="4" width="64" height="36" rx="4" fill="#173d38" stroke="#53d6a4" stroke-width="1.5"/>
+        <text x="164" y="25" text-anchor="middle" fill="#9cf3d1" font-size="9" font-weight="700">卧室 ★</text>
+
+        <!-- Study (mid-right, unmapped) -->
+        <rect x="132" y="44" width="64" height="30" rx="4" fill="#1a2433" stroke="#4c5c74" stroke-width="1" stroke-dasharray="2 2"/>
+        <text x="164" y="62" text-anchor="middle" fill="#95a7c0" font-size="8.5">书房 (待探)</text>
+
+        <!-- Bathroom (bottom-right, forbidden) -->
+        <rect x="132" y="78" width="64" height="28" rx="4" fill="#3b1924" stroke="#d95364" stroke-width="1.2" stroke-dasharray="3 2"/>
+        <text x="164" y="95" text-anchor="middle" fill="#ff9ca6" font-size="8.5" font-weight="600">卫生间 禁</text>
+
+        <!-- Dock Marker in Living Room -->
+        <rect x="13" y="18" width="12" height="12" rx="3" fill="#23486e" stroke="#81eeff" stroke-width="1"/>
+        <text x="19" y="27" text-anchor="middle" fill="#81eeff" font-size="7" font-weight="700">充</text>
+
+        <!-- Planned Route Polyline: Living Room -> Corridor -> Bedroom -->
+        <polyline points="50,38 111,38 111,22 158,22" fill="none" stroke="#62dca7" stroke-width="2.2" stroke-dasharray="4 2.5"/>
+        <circle cx="158" cy="22" r="3.4" fill="#62dca7"/>
+
+        <!-- Robot Pose + Heading Cone -->
+        <polygon points="50,38 69,30 69,46" fill="#81eeff" fill-opacity="0.32"/>
+        <circle cx="50" cy="38" r="4.2" fill="#81eeff" stroke="#08121f" stroke-width="1.2"/>
+      </g>
+
+      <!-- Bottom Single-Line High-Contrast Navigation Prompt -->
+      <rect x="10" y="172" width="238" height="34" rx="8" fill="#112438" stroke="#53d6a4" stroke-width="1.2"/>
+      <text x="129" y="194" text-anchor="middle" fill="#fff2b2" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="12.5" font-weight="700">直行进走廊 → 去卧室 · 厨房禁入</text>
+    </g>
+
+    <!-- Bottom Viewer Toolbar -->
+    <g font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="13">
+      <rect x="42" y="568" width="88" height="38" rx="9" fill="url(#blueBtn)"/>
+      <text x="86" y="592" text-anchor="middle" fill="#ffffff" font-weight="600">1080P</text>
+
+      <rect x="140" y="568" width="102" height="38" rx="9" fill="#202c3e" stroke="#354660"/>
+      <text x="191" y="592" text-anchor="middle" fill="#dbe6f7">重连视频</text>
+
+      <rect x="252" y="568" width="106" height="38" rx="9" fill="#202c3e" stroke="#354660"/>
+      <text x="305" y="592" text-anchor="middle" fill="#dbe6f7">开始录像</text>
+
+      <rect x="368" y="568" width="114" height="38" rx="9" fill="#202c3e" stroke="#354660"/>
+      <text x="425" y="592" text-anchor="middle" fill="#81eeff">立即重定位</text>
+
+      <rect x="492" y="568" width="124" height="38" rx="9" fill="#202c3e" stroke="#354660"/>
+      <text x="554" y="592" text-anchor="middle" fill="#62dca7">整房目标: 卧室</text>
+
+      <rect x="626" y="568" width="142" height="38" rx="9" fill="#202c3e" stroke="#354660"/>
+      <text x="697" y="592" text-anchor="middle" fill="#c7d5e8">全屏 / 方向参考</text>
+    </g>
+  </g>
+
+  <!-- Right Controls Sidebar -->
+  <g font-family="Segoe UI, Microsoft YaHei UI, sans-serif">
+    <rect x="802" y="64" width="294" height="562" rx="16" fill="url(#cardGrad)" stroke="#2b384e" stroke-width="1.5"/>
+
+    <text x="824" y="96" fill="#eef4ff" font-size="16" font-weight="700">连续驾驶</text>
+    <text x="1074" y="96" text-anchor="end" fill="#92a7c4" font-size="12">代理 / 人工双控</text>
+
+    <!-- Virtual Joystick -->
+    <circle cx="949" cy="186" r="68" fill="#101826" stroke="#31445f" stroke-width="2"/>
+    <circle cx="949" cy="186" r="42" fill="none" stroke="#24344c" stroke-dasharray="4 4"/>
+    <circle cx="949" cy="186" r="21" fill="url(#blueBtn)" stroke="#7db1ff" stroke-width="2"/>
+    <text x="949" y="136" text-anchor="middle" fill="#92a7c4" font-size="12">前</text>
+    <text x="949" y="246" text-anchor="middle" fill="#92a7c4" font-size="12">后</text>
+    <text x="894" y="191" text-anchor="middle" fill="#92a7c4" font-size="12">左</text>
+    <text x="1004" y="191" text-anchor="middle" fill="#92a7c4" font-size="12">右</text>
+
+    <!-- Speed Sliders (Default 40% / 45% / 10%) -->
+    <g font-size="13">
+      <text x="824" y="286" fill="#cdd9ea">前进后退</text>
+      <text x="1074" y="286" text-anchor="end" fill="#81eeff" font-weight="600">40%</text>
+      <rect x="824" y="294" width="250" height="8" rx="4" fill="#253247"/>
+      <rect x="824" y="294" width="125" height="8" rx="4" fill="#3a82ff"/>
+      <circle cx="949" cy="298" r="7" fill="#eef4ff"/>
+
+      <text x="824" y="330" fill="#cdd9ea">原地转向 (默认起步)</text>
+      <text x="1074" y="330" text-anchor="end" fill="#62dca7" font-weight="600">45%</text>
+      <rect x="824" y="338" width="250" height="8" rx="4" fill="#253247"/>
+      <rect x="824" y="338" width="141" height="8" rx="4" fill="#53d6a4"/>
+      <circle cx="965" cy="342" r="7" fill="#eef4ff"/>
+
+      <text x="824" y="374" fill="#cdd9ea">行进中转向</text>
+      <text x="1074" y="374" text-anchor="end" fill="#81eeff" font-weight="600">10%</text>
+      <rect x="824" y="382" width="250" height="8" rx="4" fill="#253247"/>
+      <rect x="824" y="382" width="32" height="8" rx="4" fill="#3a82ff"/>
+      <circle cx="856" cy="386" r="7" fill="#eef4ff"/>
+    </g>
+
+    <!-- Emergency Stop -->
+    <rect x="824" y="412" width="250" height="46" rx="12" fill="url(#redBtn)"/>
+    <text x="949" y="441" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">紧急停止 (Space)</text>
+
+    <!-- Quick Actions -->
+    <g font-size="13">
+      <rect x="824" y="474" width="120" height="38" rx="10" fill="#202c3e" stroke="#354660"/>
+      <text x="884" y="498" text-anchor="middle" fill="#eef4ff">唤醒</text>
+
+      <rect x="954" y="474" width="120" height="38" rx="10" fill="#202c3e" stroke="#354660"/>
+      <text x="1014" y="498" text-anchor="middle" fill="#eef4ff">休眠</text>
+
+      <rect x="824" y="522" width="120" height="38" rx="10" fill="#202c3e" stroke="#354660"/>
+      <text x="884" y="546" text-anchor="middle" fill="#62dca7">自动回充</text>
+
+      <rect x="954" y="522" width="120" height="38" rx="10" fill="#202c3e" stroke="#354660"/>
+      <text x="1014" y="546" text-anchor="middle" fill="#ffce73">停止回充</text>
+    </g>
+
+    <!-- Drawer Button -->
+    <rect x="824" y="572" width="250" height="38" rx="10" fill="#182334" stroke="#3c5678"/>
+    <text x="949" y="596" text-anchor="middle" fill="#81eeff" font-size="13" font-weight="600">更多功能 (目标 / 禁止区 / 改名)</text>
+  </g>
+</svg>

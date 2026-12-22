@@ -1,0 +1,122 @@
+{
+  "schema": "ebo.room_priors.v2",
+  "rooms": {
+    "living_room": {
+      "display_name": "客厅",
+      "access": "allowed",
+      "aliases": [
+        "客厅",
+        "大厅",
+        "沙发区",
+        "电视区"
+      ],
+      "connected_to": [
+        "corridor",
+        "kitchen"
+      ],
+      "visual_cues": [
+        "沙发",
+        "电视"
+      ],
+      "spatial_traits": "开阔公共活动区示例, 含充电座停靠区 (复制 data_example/ 至本地 data/ 后按实际环境修改)",
+      "disambiguation_note": "仅远处透过走廊口看到公共区家具而近处为窄通道时, 优先判为走廊"
+    },
+    "corridor": {
+      "display_name": "走廊",
+      "access": "allowed",
+      "aliases": [
+        "走廊",
+        "过道",
+        "通道"
+      ],
+      "connected_to": [
+        "living_room",
+        "bedroom",
+        "study",
+        "bathroom"
+      ],
+      "visual_cues": [
+        "房门",
+        "窄通道"
+      ],
+      "spatial_traits": "连接公共区与各独立房间的拓扑枢纽过道示例",
+      "disambiguation_note": "近景为窄过道且两侧见房门时优先归属走廊"
+    },
+    "bedroom": {
+      "display_name": "卧室",
+      "access": "allowed",
+      "aliases": [
+        "卧室",
+        "主卧",
+        "大卧室"
+      ],
+      "connected_to": [
+        "corridor"
+      ],
+      "visual_cues": [
+        "床",
+        "衣柜"
+      ],
+      "spatial_traits": "标准卧室区域示例, 连接走廊",
+      "disambiguation_note": "复制 data_example/ 至本地 data/ 后可按实际房间数量与名称扩展"
+    },
+    "study": {
+      "display_name": "书房",
+      "access": "allowed",
+      "aliases": [
+        "书房",
+        "工作间",
+        "电脑房"
+      ],
+      "connected_to": [
+        "corridor"
+      ],
+      "visual_cues": [
+        "书桌",
+        "显示器"
+      ],
+      "spatial_traits": "书房或工作间区域示例, 默认处于待探索状态",
+      "disambiguation_note": "复制 data_example/ 至本地 data/ 后可按实际环境自定义"
+    },
+    "kitchen": {
+      "display_name": "厨房",
+      "access": "forbidden",
+      "forbidden_reason": "示例禁止区 (地面易有油污与水渍, 严禁驶入)",
+      "aliases": [
+        "厨房",
+        "灶台区"
+      ],
+      "connected_to": [
+        "living_room"
+      ],
+      "visual_cues": [
+        "橱柜",
+        "水槽",
+        "灶台"
+      ],
+      "spatial_traits": "烹饪区域示例, 无论门是否敞开均禁止进入",
+      "disambiguation_note": "路径规划与引导目标在唤醒移动前即硬拦截"
+    },
+    "bathroom": {
+      "display_name": "卫生间",
+      "access": "forbidden",
+      "forbidden_reason": "示例禁止区 (易有水渍与高门槛, 严禁驶入)",
+      "aliases": [
+        "卫生间",
+        "洗手间",
+        "浴室",
+        "厕所"
+      ],
+      "connected_to": [
+        "corridor"
+      ],
+      "visual_cues": [
+        "洗手台",
+        "马桶",
+        "门槛"
+      ],
+      "spatial_traits": "卫浴区域示例, 经过门口时只可直行路过",
+      "disambiguation_note": "路径规划与引导目标在唤醒移动前即硬拦截"
+    }
+  }
+}

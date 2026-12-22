@@ -1,0 +1,18 @@
+{
+  "default_store_rel": "data/memory_store/default",
+  "default_data_rel": "data",
+  "explore_forward_speed": 0.45,
+  "explore_turn_speed": 0.55,
+  "explore_backup_speed": -0.4,
+  "explore_step_duration_sec": 0.7,
+  "explore_turn_duration_sec": 0.5,
+  "explore_backup_duration_sec": 0.45,
+  "max_backward_duration_sec": 0.5,
+  "turn_min_visual_shift_pct": 2.5,
+  "turn_boost_delta": 0.15,
+  "turn_boost_max_speed": 0.7,
+  "explore_max_steps_default": 6,
+  "explore_max_steps_hard": 20,
+  "panel_url": "http://127.0.0.1:18588",
+  "auto_start_panel": true
+}
