@@ -65,6 +65,7 @@ class BrainMapState:
         self.layout_path = Path(layout_path)
         self._lock = threading.RLock()
         self._graph_mtime: float = 0.0
+        self._store_sig: tuple[tuple[int, int] | None, ...] = ()
         self.memory: TopologicalMemory = TopologicalMemory()
         self.layout: dict[str, Any] = load_map_layout(self.store_dir, self.layout_path)
         self.goal_query: str = default_goal.strip()
@@ -88,21 +89,42 @@ class BrainMapState:
         }
         self.reload_if_changed(force=True)
 
+    def _store_files_signature(self) -> tuple[tuple[int, int] | None, ...]:
+        """Track graph.json, room_priors.json, and map_layout.json so edits hot-reload cleanly."""
+        paths = (
+            self.store_dir / "graph.json",
+            self.store_dir / "room_priors.json",
+            self.store_dir / "map_layout.json",
+            self.layout_path,
+        )
+        sig: list[tuple[int, int] | None] = []
+        for p in paths:
+            try:
+                st = p.stat()
+                sig.append((st.st_mtime_ns, st.st_size))
+            except OSError:
+                sig.append(None)
+        return tuple(sig)
+
     def reload_if_changed(self, force: bool = False) -> bool:
-        """Reload persistent memory store if graph.json changed on disk."""
+        """Reload persistent memory store and layout if graph, room priors, or layout changed on disk."""
         graph_file = self.store_dir / "graph.json"
         with self._lock:
+            sig = self._store_files_signature()
             if not graph_file.exists():
-                if force:
+                if force or sig != self._store_sig:
                     self.memory = TopologicalMemory()
                     self.layout = load_map_layout(self.store_dir, self.layout_path)
+                    self._store_sig = sig
+                    return True
                 return False
             mtime = graph_file.stat().st_mtime
-            if not force and mtime == self._graph_mtime:
+            if not force and sig == self._store_sig:
                 return False
             self.memory = TopologicalMemory.load(self.store_dir)
             self.layout = load_map_layout(self.store_dir, self.layout_path)
             self._graph_mtime = mtime
+            self._store_sig = sig
             if self._pose["node_id"] is None and self.memory.current_node_id in self.memory.nodes:
                 cur = self.memory.nodes[self.memory.current_node_id]
                 self._pose.update(
@@ -415,6 +437,7 @@ class BrainMapState:
             graph_file = self.store_dir / "graph.json"
             if graph_file.exists():
                 self._graph_mtime = graph_file.stat().st_mtime
+            self._store_sig = self._store_files_signature()
             if self._pose.get("node_id") == node_id:
                 self._pose["label"] = node.label
                 self._pose["zone"] = node.zone

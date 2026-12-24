@@ -513,6 +513,16 @@ class PanelServerTest(unittest.TestCase):
         self.assertEqual((ox, oy, oh), (95.0, 50.0, 123.0))
         self.assertEqual(ms_override.layout["dock"]["heading_deg"], 45)
 
+        # Hot-reload when only map_layout.json changes (without touching graph.json)
+        override_v2 = {
+            "dock": {"label": "充电座", "node_id": "N00", "zone": "living_room", "x": 14, "y": 64, "heading_deg": 0},
+            "node_anchors": {"N01": {"x": 114, "y": 82, "heading_deg": 90}},
+        }
+        (self.store_dir / "map_layout.json").write_text(json.dumps(override_v2, ensure_ascii=False), encoding="utf-8")
+        snap = ms_override.snapshot()
+        self.assertEqual(snap["layout"]["dock"]["heading_deg"], 0)
+        self.assertEqual(ms_override.project_node("N01", "corridor"), (114.0, 82.0, 90.0))
+
 
 if __name__ == "__main__":
     unittest.main()
